@@ -1,4 +1,4 @@
 # LR-repository
-This is my first repository, yay.
+This is my first repository, yay!
 
 

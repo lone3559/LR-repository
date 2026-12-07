@@ -1,5 +1,5 @@
 # LR-repository
-This is my first repository.
-I am looking forward to learning more.
+This is my first repository, yay!
+It is also a test.
 
-There is a problem
+
